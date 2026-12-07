@@ -1,6 +1,6 @@
 # Crypto paper bot (weekly trend)
 
-Paper money only. Prices through **2026-12-05** (daily close, UTC). Checks daily, trades only on Sunday's close if the trend votes changed. Runs free on GitHub Actions.
+Paper money only. Prices through **2026-12-06** (daily close, UTC). Checks daily, trades only on Sunday's close if the trend votes changed. Runs free on GitHub Actions.
 
 ![equity](out/equity.svg)
 
@@ -12,8 +12,8 @@ Paper money only. Prices through **2026-12-05** (daily close, UTC). Checks daily
 
 | Coin | Price | 100d | 150d | 200d | 250d | 12-month | Target in coin |
 |---|---|---|---|---|---|---|---|
-| BTCUSD | $43,027.70 | no | no | no | no | no | 0% of its half |
-| ETHUSD | $1,328.03 | no | no | no | no | no | 0% of its half |
+| BTCUSD | $46,385.80 | no | no | no | no | no | 0% of its half |
+| ETHUSD | $1,430.68 | no | no | no | no | no | 0% of its half |
 
 Expectancy (average profit/loss per sell, fees included): $-17.93 over 4 sells
 
