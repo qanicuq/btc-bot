@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-12-07 13:44",
+  "run_utc": "2026-12-08 14:37",
   "ok": true,
   "new_1m_candles": 2880,
   "data_through": {
-    "BTCUSDT": "2026-12-06 23:59",
-    "ETHUSDT": "2026-12-06 23:59"
+    "BTCUSDT": "2026-12-07 23:59",
+    "ETHUSDT": "2026-12-07 23:59"
   },
   "error": null
 }
