@@ -1,8 +1,8 @@
 name: Update BTC/ETH data
 
 on:
-  schedule:
-    - cron: "17 3 * * *"        # daily 03:17 UTC, after Binance publishes yesterday's file
+  # Started by cron-job.org job "btc-bot update data (03:17 UTC)", daily 03:17 UTC (Dec 11 2026),
+  # not GitHub's own scheduler, which was starting runs hours late or skipping them.
   workflow_dispatch: {}          # "Run workflow" button on the Actions tab
   push:
     branches: [main]

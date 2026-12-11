@@ -1,12 +1,8 @@
 name: Weekly 200W SMA buy-limit alert
 
 on:
-  schedule:
-    # Saturday 00:15 New York time, 15 min after Webull's weekly bar closes.
-    # GitHub only speaks UTC: 04:15 UTC in summer (EDT), 05:15 UTC in winter (EST).
-    # Both run; the second one sees the alert was already sent and stops.
-    - cron: "15 4 * * 6"
-    - cron: "15 5 * * 6"
+  # Started by cron-job.org job "btc-bot weekly SMA alert (Sat 12:15 AM NY)", Saturdays 00:15 New York time (Dec 11 2026),
+  # not GitHub's own scheduler, which was starting runs hours late or skipping them.
   workflow_dispatch: {}         # "Run workflow" button on the Actions tab
   push:
     paths: [".github/sma-request"]   # Claude can request a run by committing this file
