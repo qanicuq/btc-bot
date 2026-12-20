@@ -1,10 +1,10 @@
 {
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "equity": 928.29,
  "drawdown": -0.0738,
  "prices": {
-  "BTCUSD": 45700.1,
-  "ETHUSD": 1514.6
+  "BTCUSD": 47040.6,
+  "ETHUSD": 1563.19
  },
  "targets": {
   "BTCUSD": 0.0,
